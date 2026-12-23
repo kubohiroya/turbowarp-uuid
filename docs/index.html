@@ -17,8 +17,27 @@
     pre { padding: 16px; border-radius: 8px; background: light-dark(#f1f5f4, #172625); white-space: pre-wrap; }
     section { scroll-margin-top: 24px; } footer { margin-top: 48px; border-top: 1px solid #78918d; padding-top: 20px; }
   </style>
+  <link rel="alternate" hreflang="en" href="https://kubohiroya.github.io/turbowarp-uuid/en/">
+  <link rel="alternate" hreflang="ja" href="https://kubohiroya.github.io/turbowarp-uuid/">
+  <link rel="stylesheet" href="./assets/package-overview.css">
 </head>
 <body>
+<section class="package-overview" data-package-overview aria-labelledby="overview-purpose">
+  <div class="overview-panel">
+    <p class="overview-name">UUID</p>
+    <h2 class="overview-purpose" id="overview-purpose">固有のIDを発行する</h2>
+    <div class="overview-example" role="img" aria-label="UUID v4またはv7を生成し、文字列がUUIDの形式に合っているかを判定できます。">
+      <span class="overview-value">発行</span>
+      <span aria-hidden="true">→</span>
+      <span class="overview-value overview-result">UUID</span>
+    </div>
+  </div>
+</section>
+<div class="package-overview-guide">
+  <p>UUID v4またはv7を生成し、文字列がUUIDの形式に合っているかを判定できます。</p>
+  <p><a href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-uuid%2Fsamples%2Fgenerate-and-check-uuid.sb3">エディターで試す</a> · <a href="https://github.com/kubohiroya/turbowarp-uuid/blob/main/README.ja.md">使い方と利用条件</a></p>
+</div>
+
   <header>
     <p class="eyebrow">TURBOWARP EXTENSION · 0.1.0</p>
     <h1>TurboWarp-UUID</h1>
@@ -81,8 +100,7 @@
   </footer>
 <!-- The shared TurboWarp Plus header. It inserts itself at the top of the
      page in a shadow root, so it cannot disturb the styles below. -->
-<script type="module"
-        src="https://kubohiroya.github.io/turbowarp-plus-site-header/dist/auto.js"></script>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-plus-site-header@0.2.1/dist/auto.js"></script>
 <section id="runnable-sample"><h2>Runnable sample / 実行できるサンプル</h2>
 <p><a href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=en&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-uuid%2Fsamples%2Fgenerate-and-check-uuid.sb3">Open in TurboWarp Plus Editor</a> · <a href="https://kubohiroya.github.io/turbowarp-uuid/samples/generate-and-check-uuid.sb3">Download generate-and-check-uuid.sb3</a></p>
 <p>Two new UUIDs; both validation results are true.</p><p>緑の旗を押します。</p></section>
