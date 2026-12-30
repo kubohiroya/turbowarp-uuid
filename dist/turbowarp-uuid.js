@@ -3,6 +3,9 @@
 // Description: Generate UUID v4/v7 and validate UUID strings in TurboWarp.
 // By: Hiroya Kubo
 // License: MPL-2.0
+// Version: 0.6.2
+// Package: @kubohiroya/turbowarp-uuid
+// Repository: https://github.com/kubohiroya/turbowarp-uuid
 
 (function (Scratch) {
   'use strict';
