@@ -84,7 +84,7 @@ Checks a complete, hyphenated UUID string, case-insensitively. Accepts versions 
 
 ## Development
 
-Requires Node.js >=24 and pnpm 11.28.8.
+Requires Node.js >=24 and pnpm 12.31.0.
 
 ```bash
 npm install --global corepack@latest

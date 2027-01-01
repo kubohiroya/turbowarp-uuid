@@ -54,7 +54,7 @@ v7には生成時刻が含まれます。同一ミリ秒内の生成順や、時
 
 ## 開発
 
-Node.js >=24、pnpm 11.28.8を使用します。
+Node.js >=24、pnpm 12.31.0を使用します。
 
 ```bash
 npm install --global corepack@latest
